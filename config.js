@@ -6,11 +6,12 @@ window.RENWEB = {
   takimEposta: "renweb.iletisim@gmail.com",
   githubUrl: "", // örn. "https://github.com/renweb-takim/renweb" (kod açıksa)
   linkedin: {
-    ege: "https://www.linkedin.com/in/levent-alp%C3%B6ge-b6426319/", // Ege Rasim
+    ege: "https://www.linkedin.com/in/ege-rasim-8646243a0?utm_source=share_via&utm_content=profile&utm_medium=member_android", // Ege Rasim
     sena: "https://www.linkedin.com/in/sena-%C3%A7oban-ba01a41a8/", // Sena Çoban
     alp: "https://www.linkedin.com/in/koksalalp/", // Alp Eren Köksal
     bersan: "https://www.linkedin.com/in/ber%C5%9Fan-kayra-korkmaz-4535a0255/", // Berşan Kayra Korkmaz
-    feyza: "https://www.linkedin.com/in/alime-feyza-%C5%9Fahin-49b017198/", // Alime Feyza Şahin
+    feyza:
+      "https://www.linkedin.com/in/alime-feyza-%C5%9Fahin-49b017198?utm_source=share_via&utm_content=profile&utm_medium=member_ios", // Alime Feyza Şahin
   },
   // Fotoğraf eklemek için dosyayı img/ekip/ klasörüne koyup yolunu yazın, örn. "img/ekip/feyza.jpg"
   foto: {
